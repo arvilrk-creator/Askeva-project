@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechForge | About Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Tech<span>Forge</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <svg class="hamburger-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+        <div class="mobile-drawer">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container page-content animate-fade-in">
+        <section class="text-center mb-large">
+            <div class="container-narrow">
+                <h1>About Our Agency</h1>
+                <div class="divider"></div>
+                <p class="lead-text">Founded on the philosophy that modern user interfaces shouldn't trade technical efficiency for premium layout styles. We are software engineers dedicated to semantic web formatting.</p>
+            </div>
+        </section>
+
+        <section class="grid grid-2 mb-large">
+            <div class="card card-about">
+                <h2><span class="dot"></span>Our Corporate Mission</h2>
+                <p>Empowering digital growth by building highly predictable, clean structures that minimize complex dependency hierarchies across runtime deployments.</p>
+            </div>
+            <div class="card card-about">
+                <h2><span class="dot"></span>Strategic Future Vision</h2>
+                <p>To lead the structural transition back toward lightweight native codebases, verifying that accessibility remains universally prioritized worldwide.</p>
+            </div>
+        </section>
+
+        <section class="banner-dark text-center">
+            <h2>Why Project Reviewers Choose Us</h2>
+            <div class="grid grid-3 mt-medium">
+                <div class="metric-item">
+                    <div class="metric-num">01</div>
+                    <h3>Clean Dependencies</h3>
+                    <p>Zero extraneous runtime modules to drag downstream browsers down.</p>
+                </div>
+                <div class="metric-item border-x">
+                    <div class="metric-num">02</div>
+                    <h3>Semantic Structure</h3>
+                    <p>Strict structural hierarchy optimized directly for natural index discoverability.</p>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-num">03</div>
+                    <h3>Responsive Fluidity</h3>
+                    <p>Elastic structural containers allowing pixel-perfect display scales on mobile viewports.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand"><span class="logo">Tech<span>Forge</span></span><p>Building lightweight, high-performance digital solutions tailored to modern business ecosystems.</p></div>
+            <div class="footer-links"><h3>Quick Navigation</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Get in Touch</a></li></ul></div>
+            <div class="footer-info"><h3>Operational Standards</h3><p>Every digital interface we develop is built to prioritize raw responsiveness, accessibility compliance, and semantic text layouts.</p></div>
+        </div>
+        <div class="footer-bottom text-center"><p>&copy; 2026 TechForge Inc. All rights reserved.</p></div>
+    </footer>
+
+    <script>
+        document.querySelector('.mobile-menu-btn').addEventListener('click', () => {
+            const drawer = document.querySelector('.mobile-drawer');
+            drawer.classList.toggle('open');
+            drawer.style.maxHeight = drawer.classList.contains('open') ? drawer.scrollHeight + "px" : "0px";
+        });
+    </script>
+</body>
+</html>

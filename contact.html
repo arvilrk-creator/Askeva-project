@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechForge | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Tech<span>Forge</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <svg class="hamburger-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+        <div class="mobile-drawer">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container page-content animate-fade-in">
+        <div class="text-center mb-large">
+            <h1>Initiate Communication</h1>
+            <div class="divider"></div>
+        </div>
+
+        <div class="contact-wrapper">
+            <div class="contact-form-container">
+                <div id="success-alert" class="alert hidden">
+                    Transmission successful! Data captured cleanly within runtime event states.
+                </div>
+                
+                <form id="contact-form" class="form-layout">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" required placeholder="">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" required placeholder="">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message Description</label>
+                        <textarea id="message" rows="5" required placeholder="Provide engineering submission specs..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit">Submit Routing Request</button>
+                </form>
+            </div>
+
+            <div class="contact-sidebar">
+                <div class="sidebar-card info-card">
+                    <h3>Corporate Office Address</h3>
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <p>TechForge IT Park, Block A, 5th Floor,<br>Taramani Mill Road, Tech Zone,<br>Chennai, Tamil Nadu 600113</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">✉️</span>
+                        <a href="mailto:info@techforge.com">info@techforge.com</a>
+                    </div>
+                </div>
+                <div class="sidebar-card advisory-card">
+                    <p><strong>Technical Notice:</strong> This input form structure routes safely through standard submission event hooks, dropping data metrics cleanly directly into an active feedback execution process.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand"><span class="logo">Tech<span>Forge</span></span><p>Building lightweight, high-performance digital solutions tailored to modern business ecosystems.</p></div>
+            <div class="footer-links"><h3>Quick Navigation</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Get in Touch</a></li></ul></div>
+            <div class="footer-info"><h3>Operational Standards</h3><p>Every digital interface we develop is built to prioritize raw responsiveness, accessibility compliance, and semantic text layouts.</p></div>
+        </div>
+        <div class="footer-bottom text-center"><p>&copy; 2026 TechForge Inc. All rights reserved.</p></div>
+    </footer>
+
+    <script>
+        // Drawer toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', () => {
+            const drawer = document.querySelector('.mobile-drawer');
+            drawer.classList.toggle('open');
+            drawer.style.maxHeight = drawer.classList.contains('open') ? drawer.scrollHeight + "px" : "0px";
+        });
+
+        // Interactive submission capture
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const alertBox = document.getElementById('success-alert');
+            alertBox.classList.remove('hidden');
+            e.target.reset();
+            setTimeout(() => alertBox.classList.add('hidden'), 4000);
+        });
+    </script>
+</body>
+</html>

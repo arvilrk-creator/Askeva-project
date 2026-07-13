@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechForge | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Arvil<span>Tech</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <svg class="hamburger-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+        <div class="mobile-drawer">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="animate-fade-in">
+        <section class="hero-banner">
+            <div class="hero-content">
+                <h1>Engineered for Native Web Performance</h1>
+                <p>A fast, responsive showcase of raw web standards built without external framework bloated overhead.</p>
+                <div class="hero-actions">
+                    <a href="services.html" class="btn btn-primary">Explore Services</a>
+                    <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-welcome text-center">
+            <div class="container-narrow">
+                <h2>Welcome to Our Digital Space</h2>
+                <div class="divider"></div>
+                <p>We build structured, maintainable web products that bridge raw system design with fluid user interfaces. We believe web platforms should be lightweight, instantly interactive, and simple to preserve across varying systems.</p>
+            </div>
+        </section>
+
+        <section class="section section-features bg-alt">
+            <div class="container">
+                <h2 class="text-center">Core Implementation Values</h2>
+                <div class="grid grid-3 mt-medium">
+                    <div class="card">
+                        <div class="card-icon">📱</div>
+                        <h3>Fluid Layout Design</h3>
+                        <p>Interfaces optimized engine-wide to fluidly realign across variable viewport breakpoints layout-wide.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">⚡</div>
+                        <h3>Performance First Architecture</h3>
+                        <p>Stripped of heavy frameworks to protect asset core load times, rendering clean native document layouts.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🧱</div>
+                        <h3>Modular File Paradigms</h3>
+                        <p>Completely separated asset structures making future architectural transformations direct and simple.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand"><span class="logo">Tech<span>Forge</span></span><p>Building lightweight, high-performance digital solutions tailored to modern business ecosystems.</p></div>
+            <div class="footer-links"><h3>Quick Navigation</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Get in Touch</a></li></ul></div>
+            <div class="footer-info"><h3>Operational Standards</h3><p>Every digital interface we develop is built to prioritize raw responsiveness, accessibility compliance, and semantic text layouts.</p></div>
+        </div>
+        <div class="footer-bottom text-center"><p>&copy; 2026 TechForge Inc. All rights reserved.</p></div>
+    </footer>
+
+    <script>
+        document.querySelector('.mobile-menu-btn').addEventListener('click', () => {
+            const drawer = document.querySelector('.mobile-drawer');
+            drawer.classList.toggle('open');
+            drawer.style.maxHeight = drawer.classList.contains('open') ? drawer.scrollHeight + "px" : "0px";
+        });
+    </script>
+</body>
+</html>

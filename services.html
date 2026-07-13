@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechForge | Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Tech<span>Forge</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <svg class="hamburger-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+        <div class="mobile-drawer">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container page-content animate-fade-in">
+        <div class="text-center max-w-2xl mx-auto mb-large">
+            <h1>Our Technical Capabilities</h1>
+            <div class="divider"></div>
+            <p class="lead-text">Engineered explicitly for system execution speed, strict web specifications compliance, and fluid responsive behaviors.</p>
+        </div>
+
+        <div class="grid grid-2">
+            <!-- Card 1 -->
+            <div class="card flex-row">
+                <div class="service-icon-box">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+                </div>
+                <div>
+                    <h3>Custom Full-Stack Architectures</h3>
+                    <p>End-to-end development focusing on clean transactional states, decoupled data models, and component runtime optimization algorithms.</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card flex-row">
+                <div class="service-icon-box">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+                </div>
+                <div>
+                    <h3>UI/UX Responsive Layout Buildouts</h3>
+                    <p>Transforming complex wireframes into structured structural codebases featuring clean asset scales and layout balance transitions.</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card flex-row">
+                <div class="service-icon-box">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                </div>
+                <div>
+                    <h3>Performance Speed Analysis</h3>
+                    <p>Isolating thread blocks and heavy content layout layers to scale asset transmission metrics to structural maximums.</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card flex-row">
+                <div class="service-icon-box">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                </div>
+                <div>
+                    <h3>Semantic Crawl Optimizations</h3>
+                    <p>Structuring internal DOM tree hierarchies cleanly to ensure crawler architectures discover target metadata systems natively.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand"><span class="logo">Tech<span>Forge</span></span><p>Building lightweight, high-performance digital solutions tailored to modern business ecosystems.</p></div>
+            <div class="footer-links"><h3>Quick Navigation</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Get in Touch</a></li></ul></div>
+            <div class="footer-info"><h3>Operational Standards</h3><p>Every digital interface we develop is built to prioritize raw responsiveness, accessibility compliance, and semantic text layouts.</p></div>
+        </div>
+        <div class="footer-bottom text-center"><p>&copy; 2026 TechForge Inc. All rights reserved.</p></div>
+    </footer>
+
+    <script>
+        document.querySelector('.mobile-menu-btn').addEventListener('click', () => {
+            const drawer = document.querySelector('.mobile-drawer');
+            drawer.classList.toggle('open');
+            drawer.style.maxHeight = drawer.classList.contains('open') ? drawer.scrollHeight + "px" : "0px";
+        });
+    </script>
+</body>
+</html>
